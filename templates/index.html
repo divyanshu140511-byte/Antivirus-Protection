@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Antivirus Defense System (Simulated)</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <meta name="csrf-token" content="{{ csrf_token() }}">
+</head>
+<body>
+  <header class="animated-background">
+    <img src="https://citizenjournal.net/wp-content/uploads/2020/01/spytm_best_anti_virus.jpg" alt="Antivirus Logo">
+    <h1>Protect Your System</h1>
+    <p>Real-time security (simulated) against malware and viruses.</p>
+  </header>
+
+  <main>
+    <h2>Scan Your Device</h2>
+    <div class="scan-options">
+      <button class="active" id="scan-file-mode">Scan a File</button>
+      <button id="scan-system-mode">Scan Entire System</button>
+    </div>
+
+    <div class="file-upload" id="file-upload-form">
+      <label for="file" class="file-label">Select File:</label>
+      <input type="file" id="file" name="file" class="file-input">
+      <button id="scan-file-button" class="scan-button">Scan File</button>
+      <div id="loading-spinner" class="loading-spinner" aria-hidden="true"></div>
+    </div>
+
+    <div class="system-scan" id="system-scan-section">
+      <p>This will perform a deep scan of the server's upload area (simulated).</p>
+      <button class="circle-button" id="deep-scan-button" title="Deep Scan">🔍</button>
+      <div id="deep-scan-spinner" class="loading-spinner" aria-hidden="true"></div>
+    </div>
+
+    <div class="scan-results" id="scan-results" aria-live="polite">
+      <h2>Scan Results</h2>
+      <p class="no-threats">No threats found yet. Your system is secure.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2023 Antivirus Defense System (Simulated)</p>
+    <a href="#" class="footer-link">Privacy Policy</a>
+    <a href="#" class="footer-link">Contact Us</a>
+  </footer>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
