@@ -2,4 +2,5 @@ Flask>=2.2
 Flask-WTF>=1.0
 Flask-Limiter>=2.8
 Flask-Talisman>=1.0
-Flask gunicorn
+gunicorn>=20.1
+
